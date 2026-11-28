@@ -1,2 +1,2 @@
 # SM64COMPILED
-Compilacion del juego mario 64 para pc
+Compilacion del juego Mario 64 para PC
